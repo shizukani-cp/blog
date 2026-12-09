@@ -55,11 +55,13 @@ const btnBaseClass = [
 <Layout>
   <aside>
     <nav id="sidebar">
-    {headings.map((h) => (
-        <p style={`font-size: ${LEVEL_AND_SIZE[h.depth] / 13}rem`}>
-          <a href={`#${encodeURIComponent(h.text)}`}>{h.text}</a>
-        </p>
-      ))}
+      <details><summary>目次はこちら</summary>
+        {headings.map((h) => (
+          <p style={`font-size: ${LEVEL_AND_SIZE[h.depth] / 13}rem`}>
+            <a href={`#${encodeURIComponent(h.text)}`}>{h.text}</a>
+          </p>
+        ))}
+      </details>
     </nav>
   </aside>
 
