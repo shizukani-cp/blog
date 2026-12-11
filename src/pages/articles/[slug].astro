@@ -77,7 +77,8 @@ const btnBaseClass = [
         ))}
       </div>
     )}
-    {post.data.archived && <small>※この記事はアーカイブされた記事です</small> }
+    {post.data.archived && <small>※この記事はアーカイブされた記事です</small><br /> }
+    <small>{post.data.description}</small>
 
     <Content />
 
