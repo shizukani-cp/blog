@@ -11,7 +11,7 @@ const formatDate = (date: Date) => {
   return date.toLocaleDateString('ja-JP', { year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/\//g, '-');
 };
 ---
-<Layout>
+<Layout title="ホーム" description="静カニのブログのホーム">
   <main id="pages">
     <label class="toggleButton">
       <input type="checkbox" id="toggleButton" class="toggleButton__checkbox" />

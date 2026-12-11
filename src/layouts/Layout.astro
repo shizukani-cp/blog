@@ -1,8 +1,11 @@
 ---
+interface Props {
+  title: string;
+  description?: string;
+}
 import "../styles/globals.css";
 
-const title = "静カニのブログ";
-const description = "静カニのブログ";
+const { title, description } = Astro.props;
 const siteUrl = "https://shizukani-cp.github.io/blog/";
 const ogImage = new URL("/shizukani_title.png", siteUrl).href;
 ---
@@ -14,12 +17,12 @@ const ogImage = new URL("/shizukani_title.png", siteUrl).href;
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 
-    <title>{title}</title>
+    <title>{title} - 静カニのブログ</title>
     <meta name="description" content={description} />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content={siteUrl} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content="{`${title} - 静カニのブログ`}" />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
 

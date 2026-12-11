@@ -21,7 +21,7 @@ const { tag } = Astro.params;
 const { posts } = Astro.props;
 
 ---
-<Layout>
+<Layout title={tag} description={`${tag}タグの記事一覧`}>
   <main>
     <h2 class="text-2xl font-bold mb-6">「{tag}」タグの記事一覧</h2>
     <div class="cards">
